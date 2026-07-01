@@ -1,0 +1,27 @@
+/* CSS BY Cody Byrnes */
+
+/* GLOBAL STYLES */
+body{
+    width: 400px;
+}
+
+/* Medium */
+@media (min-width: 600px) {
+    body {
+        min-width: 600px;
+    }
+}
+/* Large */
+@media (min-width: 900px){
+    body{
+        min-width: 900px;
+    }
+}
+
+/* Xl */
+@media (min-width: 1200px){
+    body{
+        min-width: 1200px;
+    }
+}
+
